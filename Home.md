@@ -1,1 +1,1 @@
-Welcome to the Documents wiki!
+Little notes for the sake of saving future struggles.
