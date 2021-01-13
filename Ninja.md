@@ -4,6 +4,8 @@ in gpvms
 
 after `mrbsetenv` in the build dir
 
+`setup ninja`
+
 `mrb i -j N --generator=ninja`
 
 * then whenever rebuild,
